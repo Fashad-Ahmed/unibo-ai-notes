@@ -120,3 +120,6 @@ The final score is cumulative (max 31 points for *Cum Laude*):
 * Can be done individually or in groups of 2–3 students (group changes allowed between assignments) [cite: ].
 
 
+
+
+https://avidlive.ai/llm-math#contents
