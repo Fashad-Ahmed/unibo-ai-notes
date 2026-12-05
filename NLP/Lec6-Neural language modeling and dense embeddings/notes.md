@@ -166,3 +166,6 @@ Because embeddings are learned from vast human-written corpora, they inherit and
 * **Quantifying Historical Trends:** Historical embeddings correlate accurately with societal shifts over the 20th century, mirroring changes in female workforce participation rates within specific professions and evolving ethnic portrayals in literature[cite: 114, 118].
 
 ---
+
+
+- https://jalammar.github.io/illustrated-word2vec/
